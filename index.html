@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrightPath Academy – Expert Coaching for 10th, 12th, NEET & JEE</title>
+  <meta name="description" content="BrightPath Academy offers expert coaching for 10th Standard, 12th Standard (PCM), NEET and JEE. Located in Madurai." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       LOADING SCREEN
+  ═══════════════════════════════════════════ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">BP</div>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════ -->
+  <header id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-mark">BP</span>
+        <span class="logo-text">BrightPath <em>Academy</em></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home"    class="nav-link active">Home</a>
+        <a href="#courses" class="nav-link">Courses</a>
+        <a href="#about"   class="nav-link">About</a>
+        <a href="#why"     class="nav-link">Why Us</a>
+        <a href="#enquiry" class="nav-link">Enquiry</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#enquiry" class="nav-cta btn-gold">Enrol Now</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════════ -->
+  <section id="home" class="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <i class="fas fa-star"></i> Madurai's Most Trusted Coaching Institute
+      </div>
+
+      <h1 class="hero-title reveal delay-1">
+        Build Your Future<br />
+        with <span class="gold-text">Expert Coaching</span>
+      </h1>
+
+      <p class="hero-sub reveal delay-2">
+        Comprehensive coaching for <strong>10th Standard</strong>, <strong>12th PCM</strong>,
+        <strong>NEET</strong> &amp; <strong>JEE</strong> — taught by experienced faculty with
+        a proven track record of student success.
+      </p>
+
+      <div class="hero-actions reveal delay-3">
+        <a href="https://wa.me/919876543210?text=Hi%2C%20I%20am%20interested%20in%20your%20coaching%20classes.%20Please%20share%20details."
+           class="btn btn-whatsapp" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+        </a>
+        <a href="#courses" class="btn btn-outline">
+          View Courses <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="hero-stats reveal delay-4">
+        <div class="stat">
+          <span class="stat-num" data-target="500">0</span><span>+</span>
+          <p>Students Placed</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="12">0</span><span>+</span>
+          <p>Years Experience</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="95">0</span><span>%</span>
+          <p>Success Rate</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal delay-2">
+      <div class="hero-image-card">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644"
+     alt="Students studying"  />
+        <div class="floating-badge badge-neet">
+          <i class="fas fa-flask"></i> NEET 2024<br /><strong>AIR 142</strong>
+        </div>
+        <div class="floating-badge badge-jee">
+          <i class="fas fa-calculator"></i> JEE 2024<br /><strong>99.2%ile</strong>
+        </div>
+      </div>
+    </div>
+
+    <a href="#courses" class="scroll-down">
+      <span></span><span></span>
+    </a>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       COURSES SECTION
+  ═══════════════════════════════════════════ -->
+  <section id="courses" class="section courses-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What We Offer</span>
+        <h2 class="section-title">Our <span class="gold-text">Courses</span></h2>
+        <p class="section-sub">Structured programmes designed for academic excellence and competitive exam success.</p>
+      </div>
+
+      <div class="courses-grid">
+
+        <!-- 10th Standard -->
+        <div class="course-card reveal">
+          <div class="card-icon-wrap" style="--card-color:#1a56db;">
+            <i class="fas fa-book-open"></i>
+          </div>
+          <h3>10th Standard</h3>
+          <p class="card-tag">All Subjects</p>
+          <p class="card-desc">Comprehensive coverage of all SSLC subjects — Science, Maths, Social Studies, Languages — with board-exam-focused preparation.</p>
+          <ul class="card-features">
+            <li><i class="fas fa-check"></i> Science (Physics, Chemistry, Biology)</li>
+            <li><i class="fas fa-check"></i> Mathematics</li>
+            <li><i class="fas fa-check"></i> Social Science & Languages</li>
+            <li><i class="fas fa-check"></i> Regular Mock Tests</li>
+          </ul>
+          <a href="#enquiry" class="card-btn">Enquire Now</a>
+        </div>
+
+        <!-- 12th Standard -->
+        <div class="course-card reveal delay-1">
+          <div class="card-icon-wrap" style="--card-color:#0e9f6e;">
+            <i class="fas fa-atom"></i>
+          </div>
+          <h3>12th Standard</h3>
+          <p class="card-tag">Physics · Chemistry · Maths</p>
+          <p class="card-desc">Deep-dive into PCM concepts aligned with HSC board curriculum, covering theory, problem solving, and previous year papers.</p>
+          <ul class="card-features">
+            <li><i class="fas fa-check"></i> Physics – Mechanics to Modern</li>
+            <li><i class="fas fa-check"></i> Chemistry – Organic & Inorganic</li>
+            <li><i class="fas fa-check"></i> Mathematics – Calculus & Algebra</li>
+            <li><i class="fas fa-check"></i> Board Exam Strategy Sessions</li>
+          </ul>
+          <a href="#enquiry" class="card-btn">Enquire Now</a>
+        </div>
+
+        <!-- NEET -->
+        <div class="course-card reveal delay-2 featured-card">
+          <div class="featured-ribbon">Popular</div>
+          <div class="card-icon-wrap" style="--card-color:#e3a008;">
+            <i class="fas fa-heartbeat"></i>
+          </div>
+          <h3>NEET Coaching</h3>
+          <p class="card-tag">Physics · Chemistry · Biology</p>
+          <p class="card-desc">Targeted NEET preparation with NCERT mastery, MCQ practice banks, full-length mock tests and personalised doubt sessions.</p>
+          <ul class="card-features">
+            <li><i class="fas fa-check"></i> Physics – Concept to Application</li>
+            <li><i class="fas fa-check"></i> Chemistry – Full Syllabus</li>
+            <li><i class="fas fa-check"></i> Biology – NCERT Line by Line</li>
+            <li><i class="fas fa-check"></i> 50+ Mock Tests Included</li>
+          </ul>
+          <a href="#enquiry" class="card-btn btn-gold-fill">Enquire Now</a>
+        </div>
+
+        <!-- JEE -->
+        <div class="course-card reveal delay-3">
+          <div class="card-icon-wrap" style="--card-color:#e02424;">
+            <i class="fas fa-rocket"></i>
+          </div>
+          <h3>JEE Coaching</h3>
+          <p class="card-tag">Physics · Chemistry · Maths</p>
+          <p class="card-desc">Rigorous JEE Mains & Advanced preparation with advanced problem solving, speed techniques, and weekly performance analysis.</p>
+          <ul class="card-features">
+            <li><i class="fas fa-check"></i> Physics – IIT Level Problems</li>
+            <li><i class="fas fa-check"></i> Chemistry – Reaction Mechanisms</li>
+            <li><i class="fas fa-check"></i> Maths – Integration, Vectors, P&C</li>
+            <li><i class="fas fa-check"></i> JEE Advanced Module</li>
+          </ul>
+          <a href="#enquiry" class="card-btn">Enquire Now</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ABOUT SECTION
+  ═══════════════════════════════════════════ -->
+  <section id="about" class="section about-section">
+    <div class="container about-grid">
+
+      <div class="about-image reveal">
+        <div class="about-img-frame">
+          <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=600&q=80"
+               alt="BrightPath Academy classroom" loading="lazy" />
+          <div class="about-exp-badge">
+            <strong>12+</strong>
+            <span>Years of<br />Excellence</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-content reveal delay-1">
+        <span class="section-tag">Who We Are</span>
+        <h2 class="section-title">Nurturing Talent,<br /><span class="gold-text">Shaping Futures</span></h2>
+        <p>Founded in 2012, <strong>BrightPath Academy</strong> has grown to become one of Madurai's most respected coaching institutes. Our mission is simple — to give every student the individual attention, resources, and guidance they deserve.</p>
+        <p>We combine academic depth with mentorship, helping students not just score marks but truly understand concepts. Our alumni have secured admissions in top medical colleges, IITs, and state universities across India.</p>
+
+        <div class="about-milestones">
+          <div class="milestone">
+            <i class="fas fa-users"></i>
+            <div>
+              <strong>500+ Successful Students</strong>
+              <p>Across NEET, JEE, 10th & 12th</p>
+            </div>
+          </div>
+          <div class="milestone">
+            <i class="fas fa-chalkboard-teacher"></i>
+            <div>
+              <strong>Expert Faculty Team</strong>
+              <p>IIT/NIT alumni & subject specialists</p>
+            </div>
+          </div>
+          <div class="milestone">
+            <i class="fas fa-trophy"></i>
+            <div>
+              <strong>95% Pass Rate</strong>
+              <p>Consistently maintained since 2015</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="#enquiry" class="btn btn-primary mt-20">Start Your Journey</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       WHY CHOOSE US
+  ═══════════════════════════════════════════ -->
+  <section id="why" class="section why-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Our Edge</span>
+        <h2 class="section-title">Why <span class="gold-text">Choose Us?</span></h2>
+        <p class="section-sub">We don't just teach — we mentor, guide, and transform.</p>
+      </div>
+
+      <div class="why-grid">
+
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fas fa-user-graduate"></i></div>
+          <h3>Experienced Faculty</h3>
+          <p>All teachers have 8+ years of teaching experience with specialised expertise in board and entrance exams.</p>
+        </div>
+
+        <div class="why-card reveal delay-1">
+          <div class="why-icon"><i class="fas fa-users-between-lines"></i></div>
+          <h3>Small Batch Size</h3>
+          <p>Maximum 20 students per batch ensures every student gets heard and supported throughout the course.</p>
+        </div>
+
+        <div class="why-card reveal delay-2">
+          <div class="why-icon"><i class="fas fa-person-chalkboard"></i></div>
+          <h3>Individual Attention</h3>
+          <p>Weekly one-on-one doubt-clearing sessions and personalised progress tracking for each student.</p>
+        </div>
+
+        <div class="why-card reveal delay-3">
+          <div class="why-icon"><i class="fas fa-bullseye"></i></div>
+          <h3>Exam-Oriented Training</h3>
+          <p>Curriculum and test series are designed around actual exam patterns — NEET, JEE, and board formats.</p>
+        </div>
+
+        <div class="why-card reveal delay-1">
+          <div class="why-icon"><i class="fas fa-indian-rupee-sign"></i></div>
+          <h3>Affordable Fees</h3>
+          <p>Quality education shouldn't break the bank. We offer flexible payment plans and merit-based scholarships.</p>
+        </div>
+
+        <div class="why-card reveal delay-2">
+          <div class="why-icon"><i class="fas fa-chart-line"></i></div>
+          <h3>Regular Assessments</h3>
+          <p>Bi-weekly tests, chapter-end quizzes, and full-length mock exams to track and improve performance.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       TESTIMONIALS
+  ═══════════════════════════════════════════ -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Student Stories</span>
+        <h2 class="section-title">What Our <span class="gold-text">Students Say</span></h2>
+      </div>
+
+      <div class="testimonial-track">
+        <div class="testimonial-wrapper" id="testimonialWrapper">
+
+          <div class="testimonial-card">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"BrightPath's NEET coaching changed my life. The faculty's dedication and the mock test series built my confidence. I secured MBBS at Government Madurai Medical College!"</p>
+            <div class="t-author">
+              <img src="https://i.pravatar.cc/60?img=47" alt="Priya" />
+              <div>
+                <strong>Priya Lakshmi</strong>
+                <span>NEET 2023 — 665/720</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"The small batch size at BrightPath is a real advantage. My JEE doubts were cleared instantly. Cleared JEE Advanced with 99.2 percentile — couldn't have done it without the team here."</p>
+            <div class="t-author">
+              <img src="https://i.pravatar.cc/60?img=12" alt="Arjun" />
+              <div>
+                <strong>Arjun Suresh</strong>
+                <span>JEE Advanced 2023 — AIR 847</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"My daughter scored 495/500 in 10th boards after joining BrightPath. The teachers are patient, thorough, and truly care about every child's progress. Highly recommended!"</p>
+            <div class="t-author">
+              <img src="https://i.pravatar.cc/60?img=32" alt="Parent" />
+              <div>
+                <strong>Mrs. Kavitha Rajan</strong>
+                <span>Parent — 10th Standard Student</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"12th PCM coaching here is outstanding. The way they break down complex calculus and thermodynamics topics made me love studying. Scored 98% in boards and cracked JEE Mains!"</p>
+            <div class="t-author">
+              <img src="https://i.pravatar.cc/60?img=55" alt="Vikram" />
+              <div>
+                <strong>Vikram Chandran</strong>
+                <span>12th HSC 2024 — 98%</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="testimonial-controls">
+          <button class="t-prev" id="tPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+          <div class="t-dots" id="tDots"></div>
+          <button class="t-next" id="tNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ENQUIRY SECTION
+  ═══════════════════════════════════════════ -->
+  <section id="enquiry" class="section enquiry-section">
+    <div class="container enquiry-grid">
+
+      <div class="enquiry-info reveal">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Ready to <span class="gold-text">Begin?</span></h2>
+        <p>Fill in the form and we'll reach out via WhatsApp within minutes. Or click the WhatsApp button to chat directly.</p>
+
+        <div class="enq-highlights">
+          <div class="enq-h"><i class="fas fa-clock"></i> Quick Response within 30 mins</div>
+          <div class="enq-h"><i class="fas fa-gift"></i> Free Demo Class for new students</div>
+          <div class="enq-h"><i class="fas fa-shield-halved"></i> No hidden fees, transparent pricing</div>
+        </div>
+
+        <a href="https://wa.me/919876543210?text=Hi%2C%20I%20am%20interested%20in%20your%20coaching%20classes.%20Please%20share%20details."
+           class="btn btn-whatsapp mt-20" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+      </div>
+
+      <div class="enquiry-form-wrap reveal delay-1">
+        <form id="enquiryForm" class="enquiry-form" novalidate>
+          <h3>Send an Enquiry</h3>
+
+          <div class="form-group">
+            <label for="name">Full Name <span>*</span></label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" autocomplete="name" />
+            <span class="form-error" id="nameErr"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number <span>*</span></label>
+            <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" autocomplete="tel" />
+            <span class="form-error" id="phoneErr"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="course">Course Interested In <span>*</span></label>
+            <select id="course" name="course">
+              <option value="">-- Select a Course --</option>
+              <option value="10th Standard – All Subjects">10th Standard – All Subjects</option>
+              <option value="12th Standard – PCM">12th Standard – Physics, Chemistry, Maths</option>
+              <option value="NEET Coaching – Physics & Chemistry">NEET Coaching – Physics &amp; Chemistry</option>
+              <option value="JEE Coaching – Physics, Chemistry & Maths">JEE Coaching – Physics, Chemistry &amp; Maths</option>
+            </select>
+            <span class="form-error" id="courseErr"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message (optional)</label>
+            <textarea id="message" name="message" rows="3" placeholder="Any specific questions or batch timing preference?"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-whatsapp w-full">
+            <i class="fab fa-whatsapp"></i> Send via WhatsApp
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CONTACT SECTION
+  ═══════════════════════════════════════════ -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Find Us</span>
+        <h2 class="section-title">Our <span class="gold-text">Location</span></h2>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-info reveal">
+          <div class="contact-card">
+            <i class="fas fa-location-dot"></i>
+            <div>
+              <strong>Address</strong>
+              <p>42, Anna Nagar Main Road,<br />Madurai – 625 020, Tamil Nadu</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-phone-volume"></i>
+            <div>
+              <strong>Phone / WhatsApp</strong>
+              <!-- ⚡ CHANGE PHONE NUMBER HERE -->
+              <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+              <p><a href="tel:+919876543211">+91 98765 43211</a></p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <strong>Email</strong>
+              <p><a href="mailto:info@brightpathacademy.in">info@brightpathacademy.in</a></p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-clock"></i>
+            <div>
+              <strong>Office Hours</strong>
+              <p>Mon – Sat: 8:00 AM – 7:00 PM<br />Sunday: 9:00 AM – 1:00 PM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-wrap reveal delay-1">
+          <!-- Google Maps embed — replace "Madurai" with your exact address -->
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31596.76025697745!2d78.1191786!3d9.9252007!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00c582b1189633%3A0xda2a6705e4d01a6e!2sMadurai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1710000000000"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="BrightPath Academy Location">
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">
+          <span class="logo-mark">BP</span>
+          <span class="logo-text">BrightPath <em>Academy</em></span>
+        </a>
+        <p>Empowering students across Madurai to achieve academic excellence and competitive exam success since 2012.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://wa.me/919876543210" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#why">Why Choose Us</a></li>
+          <li><a href="#enquiry">Enquiry</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Our Courses</h4>
+        <ul>
+          <li><a href="#courses">10th Standard – All Subjects</a></li>
+          <li><a href="#courses">12th Standard – PCM</a></li>
+          <li><a href="#courses">NEET Coaching</a></li>
+          <li><a href="#courses">JEE Coaching</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p><i class="fas fa-location-dot"></i> 42, Anna Nagar, Madurai – 625 020</p>
+        <p><i class="fas fa-phone"></i> <a href="tel:+919876543210">+91 98765 43210</a></p>
+        <p><i class="fas fa-envelope"></i> <a href="mailto:info@brightpathacademy.in">info@brightpathacademy.in</a></p>
+        <a href="#enquiry" class="btn btn-gold mt-20">Enrol Now</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> BrightPath Academy, Madurai. All Rights Reserved.</p>
+      <p>Designed with <i class="fas fa-heart" style="color:#e3a008;"></i> for student success.</p>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════
+       FLOATING WHATSAPP BUTTON
+  ═══════════════════════════════════════════ -->
+  <a href="https://wa.me/919876543210?text=Hi%2C%20I%20am%20interested%20in%20your%20coaching%20classes.%20Please%20share%20details."
+     class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-tooltip">Chat with us!</span>
+  </a>
+
+  <!-- Scroll-to-top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
